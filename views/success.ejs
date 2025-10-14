@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Registration Successful 🎉</title>
+  <link rel="stylesheet" href="../stylesheets/success.css" />
+  <script>
+    // Redirect to login page automatically
+    setTimeout(() => {
+      window.location.href = '/login';
+    }, 2500);
+  </script>
+</head>
+<body>
+  <div class="success-container">
+    <div class="checkmark">✅</div>
+    <h2><%= message || "Registration Successful!" %></h2>
+    <p>Redirecting you to the login page...</p>
+  </div>
+</body>
+</html>
